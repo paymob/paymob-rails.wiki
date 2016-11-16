@@ -1,0 +1,1 @@
+# Customized integration using the provided model and controller concerns.
